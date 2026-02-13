@@ -1,0 +1,79 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f2f4f8;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+h2 {
+  text-align: left;
+  margin: 0 0 20px;
+}
+
+/* 🔥 HORIZONTAL GRID LAYOUT */
+.grid {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: repeat(2, minmax(250px, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.card {
+  width: 250px;  
+  background: white;
+  border-radius: 14px;
+  padding: 18px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  text-align: center;
+}
+
+.title {
+  margin: 0;
+  font-size: 22px;
+}
+
+.price {
+  margin: 16px 0;
+  font-weight: bold;
+  color: #1b5e20;
+  font-size: 22px;
+}
+
+.badge {
+  display: inline-block;
+  padding: 10px 14px;
+  border-radius: 10px;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  min-width: 160px;
+}
+
+.badge.in {
+  background: #0a7a0a;
+}
+
+.badge.out {
+  background: #ff0000;
+}
